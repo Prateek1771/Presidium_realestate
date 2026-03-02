@@ -1,0 +1,108 @@
+import { Agent } from '../types';
+
+export const agents: Agent[] = [
+  {
+    id: 'agent-01',
+    name: 'Rajesh Malhotra',
+    photo:
+      'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&auto=format&fit=crop&crop=face',
+    rating: 4.9,
+    reviewCount: 312,
+    propertyCount: 198,
+    phone: '+91 98101 44231',
+    email: 'rajesh.malhotra@propeliterealty.in',
+    company: 'PropElite Realty',
+    specialization: 'luxury',
+  },
+  {
+    id: 'agent-02',
+    name: 'Priya Sharma',
+    photo:
+      'https://images.unsplash.com/photo-1494790108755-2616b612b47c?w=400&auto=format&fit=crop&crop=face',
+    rating: 4.8,
+    reviewCount: 267,
+    propertyCount: 154,
+    phone: '+91 99872 36510',
+    email: 'priya.sharma@nesthome.in',
+    company: 'NestHome Advisory',
+    specialization: 'residential',
+  },
+  {
+    id: 'agent-03',
+    name: 'Arjun Nair',
+    photo:
+      'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=400&auto=format&fit=crop&crop=face',
+    rating: 4.7,
+    reviewCount: 189,
+    propertyCount: 132,
+    phone: '+91 97443 82905',
+    email: 'arjun.nair@southindiaprops.in',
+    company: 'South India Properties',
+    specialization: 'residential',
+  },
+  {
+    id: 'agent-04',
+    name: 'Sunita Reddy',
+    photo:
+      'https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=400&auto=format&fit=crop&crop=face',
+    rating: 4.6,
+    reviewCount: 143,
+    propertyCount: 97,
+    phone: '+91 96329 57841',
+    email: 'sunita.reddy@hydhomes.in',
+    company: 'Hyderabad Homes',
+    specialization: 'rental',
+  },
+  {
+    id: 'agent-05',
+    name: 'Vikram Kapoor',
+    photo:
+      'https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=400&auto=format&fit=crop&crop=face',
+    rating: 4.5,
+    reviewCount: 208,
+    propertyCount: 176,
+    phone: '+91 98991 12340',
+    email: 'vikram.kapoor@delhincr.in',
+    company: 'Delhi NCR Realtors',
+    specialization: 'commercial',
+  },
+  {
+    id: 'agent-06',
+    name: 'Meera Iyer',
+    photo:
+      'https://images.unsplash.com/photo-1489424731084-a5d8b219a5bb?w=400&auto=format&fit=crop&crop=face',
+    rating: 4.3,
+    reviewCount: 96,
+    propertyCount: 58,
+    phone: '+91 93456 78920',
+    email: 'meera.iyer@chennaiestates.in',
+    company: 'Chennai Estates',
+    specialization: 'nri',
+  },
+  {
+    id: 'agent-07',
+    name: 'Amit Desai',
+    photo:
+      'https://images.unsplash.com/photo-1560250097-0b93528c311a?w=400&auto=format&fit=crop&crop=face',
+    rating: 4.1,
+    reviewCount: 74,
+    propertyCount: 42,
+    phone: '+91 91765 23489',
+    email: 'amit.desai@puneprops.in',
+    company: 'Pune Properties Hub',
+    specialization: 'plots',
+  },
+  {
+    id: 'agent-08',
+    name: 'Neha Joshi',
+    photo:
+      'https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=400&auto=format&fit=crop&crop=face',
+    rating: 3.8,
+    reviewCount: 52,
+    propertyCount: 28,
+    phone: '+91 90112 67345',
+    email: 'neha.joshi@mumbaiflats.in',
+    company: 'Mumbai Flats & Villas',
+    specialization: 'residential',
+  },
+];
